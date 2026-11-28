@@ -6,11 +6,11 @@ using System.Text;
 
 namespace CarBook.Persistence.Context
 {
-    public class CarBookContext:DbContext
+    public class CarBookContext : DbContext
     {
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
-            optionsBuilder.UseSqlServer("Server=.\SQLEXPRESS;initial Catalog=CarBookDb;integrated Security =true;");
+            optionsBuilder.UseSqlServer(@"Server=.\SQLEXPRESS;initial Catalog=CarBookDb;integrated Security=true;TrustServerCertificate=true;");
         }
         public DbSet<About> Abouts { get; set; }
         public DbSet<Banner> Banners { get; set; }

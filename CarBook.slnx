@@ -1,1 +1,14 @@
-<Solution />
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="Core/CarBookDomain/CarBook.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="Infrastructure/CarBook.Persistence/CarBook.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="Presentation/CarBook.WebApi/CarBook.WebApi.csproj" Id="981ca873-0954-4c85-a8dd-d151a2db54bf" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+  </Folder>
+</Solution>
