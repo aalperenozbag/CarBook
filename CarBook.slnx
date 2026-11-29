@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/Core/">
+    <Project Path="Core/CarBook.Application/CarBook.Application.csproj" Id="6d99fd9a-d6f5-475c-a681-2d33c5128927" />
     <Project Path="Core/CarBookDomain/CarBook.Domain.csproj" />
   </Folder>
   <Folder Name="/Infrastructure/">
